@@ -1,5 +1,5 @@
 {% set name = "geoai-py" %}
-{% set version = "0.44.2" %}
+{% set version = "0.45.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/geoai_py-{{ version }}.tar.gz
-  sha256: 071305c9b685e4f7a9f6c9ecddde2596815c166f2b3150bb58202074e486f677
+  sha256: 2bed8651dfb2e3b70830429cc836f017e5d7966c85c9122b5db0f06d8ef6afc8
 
 build:
   noarch: python
